@@ -16,8 +16,8 @@ budgeted purely by nodes spent (450M for the whole set, in rounds, cheapest wins
 first), so two executions write byte-identical output and every cube is always
 answered — a 22-move safety fallback is found before any deeper search starts.
 
-Practice set: **707,100 points** (see BUILD-REPORT.md), against the house
-baseline two-phase 1.0.0's **572,900**. Every solution is replay-verified
+Practice set: **697,332 points** (see BUILD-REPORT.md), against the house
+baseline two-phase 1.0.0's **585,405**. Every solution is replay-verified
 against its cube before it is written.
 
 Layout: `main.ts` (driver: rotations, round budgets, verification),
